@@ -1,1 +1,0 @@
-## Welcome to SOMLMS Learning Managemeny System
